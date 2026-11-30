@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1-rc](https://github.com/mckinsey/agents-at-scale-ark/compare/v0.2.0...v0.2.1-rc) (2026-11-30)
+
+
+### Bug Fixes
+
+* apiserver WAL-only notification ([#4079](https://github.com/mckinsey/agents-at-scale-ark/issues/4079)) ([fca153c](https://github.com/mckinsey/agents-at-scale-ark/commit/fca153c0e277080b836b346d655a18ddf68f0852))
+* tolerate XRAY-1180369 (ssh2 dev-only transitive dependency) ([#4097](https://github.com/mckinsey/agents-at-scale-ark/issues/4097)) ([a1eb697](https://github.com/mckinsey/agents-at-scale-ark/commit/a1eb697c3dd13fa3d7b52281373e8c0650083039)), closes [#4091](https://github.com/mckinsey/agents-at-scale-ark/issues/4091)
+
 ## [0.2.0-rc.3](https://github.com/mckinsey/agents-at-scale-ark/compare/v0.2.0-rc.2...v0.2.0-rc.3) (2026-11-27)
 
 
